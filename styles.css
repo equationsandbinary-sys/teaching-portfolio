@@ -511,6 +511,18 @@ h2 {
     font-size: 1.65rem;
 }
 
+.agenda-slide {
+    margin: 20px 0 0;
+}
+
+.agenda-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
 .note-card {
     padding: 22px 24px;
     background: rgba(255, 255, 255, 0.75);
@@ -610,6 +622,17 @@ h2 {
     border: 0;
     border-bottom: 1px solid var(--border-color);
     object-fit: cover;
+}
+
+.classroom-photo {
+    width: min(100%, 320px);
+    margin: 20px 0;
+}
+
+.classroom-photo img {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
 }
 
 .media-placeholder {
