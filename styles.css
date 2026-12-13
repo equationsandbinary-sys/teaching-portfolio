@@ -310,25 +310,6 @@ h2 {
     font-size: 0.9rem;
 }
 
-.home-value {
-    margin-bottom: 76px;
-    padding: 32px;
-    border: 1px solid var(--border-color);
-    border-left: 4px solid var(--accent);
-    border-radius: 6px;
-    background: rgba(255, 255, 255, 0.75);
-}
-
-.philosophy-quote {
-    margin-bottom: 16px;
-    color: var(--primary);
-    font-family: "Instrument Serif", Georgia, serif;
-    font-size: clamp(2rem, 5vw, 2.8rem);
-    font-style: italic;
-    font-weight: 400;
-    line-height: 1.2;
-}
-
 .text-link {
     color: var(--primary);
     font-family: "JetBrains Mono", monospace;
@@ -346,7 +327,8 @@ h2 {
 .lessons-grid,
 .pillars-grid,
 .courses-grid,
-.routine-grid {
+.routine-grid,
+#high-school-math .artifacts-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
@@ -555,6 +537,18 @@ h2 {
     border: 0;
 }
 
+/* Flush embed when nested inside an artifact card */
+.artifact-card .spreadsheet-frame {
+    margin-top: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+.artifact-card .spreadsheet-frame iframe {
+    height: auto;
+    aspect-ratio: 4 / 3;
+}
+
 .media-caption {
     padding: 14px 18px;
     color: var(--text-muted);
@@ -568,7 +562,7 @@ h2 {
     font-size: 0.82rem;
 }
 
-/* Makerspace Project Cards */
+/* Makerspace & Modeling Project Cards */
 .project-card {
     display: flex;
     flex-direction: column;
@@ -640,12 +634,13 @@ h2 {
 
 .classroom-photo {
     width: min(100%, 320px);
-    margin: 20px 0;
+    margin: 20px 0 0;
 }
 
 .classroom-photo img {
     height: auto;
     aspect-ratio: auto;
+    border-bottom: 0;
     object-fit: contain;
 }
 
@@ -813,8 +808,7 @@ footer span {
         margin-bottom: 48px;
     }
 
-    section,
-    .home-value {
+    section {
         margin-bottom: 56px;
     }
 }
@@ -826,51 +820,5 @@ footer span {
     .lessons-grid,
     .pillars-grid,
     .courses-grid,
-    .routine-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .stat-item:not(:last-child) {
-        padding-right: 0;
-        padding-bottom: 1rem;
-        border-right: none;
-        border-bottom: 1px solid var(--divider-light);
-    }
-
-    .home-value,
-    .contact-panel {
-        padding: 22px;
-    }
-
-    .exp-item {
-        padding: 20px;
-    }
-
-    .desmos-frame iframe {
-        height: 340px;
-    }
-
-    .spreadsheet-frame iframe {
-        height: 380px;
-    }
-
-    .resume-frame {
-        min-height: 360px;
-    }
-
-    .resume-frame iframe {
-        height: 380px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-    }
-}
+    .routine-grid,
+    #high-school-math .artifacts-grid {
